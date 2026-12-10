@@ -1,9 +1,12 @@
-title: My Site
-description: "TODO: one-line site description"
+title: Suffer Island
+description: "Suffer Island Minecraft server and Discord community"
 url: "https://gac.moe"
 remote_theme: mmistakes/minimal-mistakes@4.28.1
 minimal_mistakes_skin: default
 locale: en-US
+
+include:
+  - _pages
 
 author:
   name: "Sebastian"
