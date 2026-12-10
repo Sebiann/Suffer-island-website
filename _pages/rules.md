@@ -3,8 +3,6 @@ layout: single
 title: "Rules"
 permalink: /rules/
 ---
-## Server Rules
-
 **Discord Server:**  
 ✦ 1] Respect, Do not disrespect our staff and our members boundaries
 
