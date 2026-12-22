@@ -1,21 +1,65 @@
 title: Suffer Island
 description: "Suffer Island Minecraft server and Discord community"
-url: "https://gac.moe"
+url: "https://suffer.is"
 remote_theme: mmistakes/minimal-mistakes@4.28.1
 minimal_mistakes_skin: dark
 locale: en-US
+teaser                   : assets/images/logo-200x200.webp
+logo                     : assets/images/logo-200x200.webp
+# PNG, not WebP: some link-preview scrapers can't read WebP
+og_image                 : /assets/images/logo.png
+
+# No posts, so the feed is empty
+atom_feed:
+  hide: true
+
+footer:
+  links:
+    - label: "Discord"
+      icon: "fab fa-fw fa-discord"
+      url: "https://discord.gg/PKMjMtXvqj"
+
+# Social Sharing
+twitter:
+  username               : SufferIsland
+
+# Search engines read these as the site's official profiles; no visible output
+social:
+  type: Organization
+  name: Suffer Island
+  links:
+    - "https://x.com/SufferIsland"
+    - "https://bsky.app/profile/suffer.is"
+    - "https://www.instagram.com/suffer.is"
+    - "https://www.youtube.com/@Suffer.Island"
+    - "https://www.tiktok.com/@sufferisland"
+
+author:
+  name: "Suffer Island"
+  avatar: /assets/images/logo-200x200.webp
+  bio: "Minecraft Server and Community"
+  links:
+    - label: "X"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com/SufferIsland"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-bluesky"
+      url: "https://bsky.app/profile/suffer.is"
+    - label: "Instagram"
+      icon: "fab fa-fw fa-instagram"
+      url: "https://www.instagram.com/suffer.is"
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/@Suffer.Island"
+    - label: "TikTok"
+      icon: "fab fa-fw fa-tiktok"
+      url: "https://www.tiktok.com/@sufferisland"
+    - label: "Discord"
+      icon: "fab fa-fw fa-discord"
+      url: "https://discord.gg/PKMjMtXvqj"
 
 include:
   - _pages
-
-author:
-  name: "Sebastian"
-  avatar: # e.g. /assets/images/avatar.png
-  bio: "Head Game Maker"
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/Sebiann"
 
 plugins:
   - jekyll-remote-theme
