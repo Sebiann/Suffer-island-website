@@ -3,7 +3,11 @@ main:
     url: /
   - title: "About"
     url: /about/
-  - title: "Gallery"
-    url: /gallery/
+#  - title: "News"
+#    url: /news/
+#  - title: "Gallery"
+#    url: /gallery/
+  - title: "Applications"
+    url: /applications/
   - title: "Rules"
     url: /rules/

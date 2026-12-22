@@ -1,5 +1,8 @@
 title: Suffer Island
-description: "Suffer Island Minecraft server and Discord community"
+description: "A Discord community and Minecraft server for social deduction, survival challenges and brand-new game formats."
+# Change the invite here only: pages use site.discord_url, the links below use the *discord alias
+discord_url: &discord "https://discord.gg/PKMjMtXvqj"
+permalink: /news/:year/:month/:title/
 url: "https://suffer.is"
 remote_theme: mmistakes/minimal-mistakes@4.28.1
 minimal_mistakes_skin: dark
@@ -9,15 +12,11 @@ logo                     : assets/images/logo-200x200.webp
 # PNG, not WebP: some link-preview scrapers can't read WebP
 og_image                 : /assets/images/logo.png
 
-# No posts, so the feed is empty
-atom_feed:
-  hide: true
-
 footer:
   links:
     - label: "Discord"
       icon: "fab fa-fw fa-discord"
-      url: "https://discord.gg/PKMjMtXvqj"
+      url: *discord
 
 # Social Sharing
 twitter:
@@ -32,12 +31,12 @@ social:
     - "https://bsky.app/profile/suffer.is"
     - "https://www.instagram.com/suffer.is"
     - "https://www.youtube.com/@Suffer.Island"
-    - "https://www.tiktok.com/@sufferisland"
+#    - "https://www.tiktok.com/@sufferisland"
 
 author:
   name: "Suffer Island"
   avatar: /assets/images/logo-200x200.webp
-  bio: "Minecraft Server and Community"
+  bio: "Games designed to make you su... HAVE FUN"
   links:
     - label: "X"
       icon: "fab fa-fw fa-x-twitter"
@@ -51,12 +50,12 @@ author:
     - label: "YouTube"
       icon: "fab fa-fw fa-youtube"
       url: "https://www.youtube.com/@Suffer.Island"
-    - label: "TikTok"
-      icon: "fab fa-fw fa-tiktok"
-      url: "https://www.tiktok.com/@sufferisland"
+#    - label: "TikTok"
+#      icon: "fab fa-fw fa-tiktok"
+#      url: "https://www.tiktok.com/@sufferisland"
     - label: "Discord"
       icon: "fab fa-fw fa-discord"
-      url: "https://discord.gg/PKMjMtXvqj"
+      url: *discord
 
 include:
   - _pages
