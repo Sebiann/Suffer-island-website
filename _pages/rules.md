@@ -3,33 +3,43 @@ layout: single
 title: "Rules"
 permalink: /rules/
 ---
-**Discord Server:**  
-✦ 1] Respect, Do not disrespect our staff and our members boundaries
+These rules apply everywhere: the Discord server, voice chats, the Minecraft server and our events. You must also follow [Discord's Terms of Service](https://discord.com/terms), which means you must be at least 13.
 
-✦ 2] No spamming in chat, This counts if a total of 10 messages are sent in a couple seconds
+## Discord
 
-✦ 3] No Derogatory speech, this includes slurs and immense swearing, swearing is allowed but not towards someone and slurs are not allowed at all
+1. **Be respectful.** Don't disrespect staff, and respect other members' boundaries.
+2. **No spamming.** Don't flood the chat with messages, emojis or pings.
+3. **No slurs or targeted swearing.** Swearing is fine, but not at someone. Slurs are never allowed.
+4. **No disturbing content.** This includes sexual innuendo and other uncomfortable topics. Keep it to yourself.
+5. **No trolling or harassment.** Don't yell at staff or members over issues, start drama, or bring up past drama.
+6. **No encouraging self-harm or suicide**, even as a joke.
+7. **No advertising**, unless it's content from Suffer Island and you're part of the media team.
+8. **No inappropriate nicknames, usernames or profile pictures.** Staff will ask you to change them.
+9. **Don't share anyone's personal information** without their permission.
 
-✦ 4] No Disturbing chat, this includes sexual innuendo and other uncomfortable topics Keep It To Yourself it isn't welcome here
+## Voice chat
 
-✦ 5] No Trolling and Harassing, this means no yelling at staff or members because of issues that occur and trying to cause drama or bring up past drama
+All Discord rules apply in voice chat too.
 
-✦ 6] No Suicidal encouragement, We do not take this topic lightly whether it's a joke or not we don't wish it here
+1. **Don't overuse soundboards or voice changers.**
+2. **Don't stream inappropriate content**, such as NSFW or gore. Normal games and servers (Hypixel, Wynncraft and so on) are fine.
 
-✦ 7] No Advertisement, Unless it's content from the server and you are part of the media staff team
+## Minecraft server
 
-✦ 8] No Inappropriate Nicknames, Usernames or pfps, you will be asked to change these
+All Discord rules apply on the Minecraft server too.
 
-**Discord VCs:**  
-All discord rules from before count as well for VCs.  
-✦ 1] No over use of soundboards & Voice changers.
+1. **No hacking or exploits.** This includes X-ray, seed cracking and glitch exploits.
+2. **No griefing or trolling.** Don't steal from houses or inventories, destroy builds, or add inappropriate things to someone's build.
+3. **No killing players without their permission**, except in events and PvP games.
 
-✦ 2] No streaming of Inappropriate Games, Servers or Content, servers like hypixel, wynncraft etc. are fine to stream.
+## Events
 
-**Minecraft Server:**  
-All of the rules listed above count on the minecraft server as well as the discord  
-✦ 1] No hacking, these include X-raying, Seed Breakers and Glitch exploits
+1. **No metagaming.** Don't share game information outside the game: no DMs, other channels or stream chat during a game.
+2. **Spectators stay quiet.** If you're watching, don't give hints or information to players.
+3. **Follow the host's instructions.** The event host has the final say during their event.
 
-✦ 2] No Trolling, this includes Killing people without their permission, Stealing from houses and inventories, Griefing people by adding inappropriate aspects to someone's build and also destroying parts
+## Reporting and consequences
 
-**Failure to follow these rules will lead to consequences that will increase if it occurs**
+If someone breaks a rule, tell a staff member on the [Discord]({{ site.discord_url }}) instead of handling it yourself.
+
+Breaking the rules leads to a **warning**, then a **mute**, then a **kick**, then a **ban**. Staff can skip steps for serious cases. Using another account to get around a punishment gets all your accounts banned.
