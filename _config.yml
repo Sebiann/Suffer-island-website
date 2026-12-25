@@ -31,7 +31,7 @@ social:
     - "https://bsky.app/profile/suffer.is"
     - "https://www.instagram.com/suffer.is"
     - "https://www.youtube.com/@Suffer.Island"
-#    - "https://www.tiktok.com/@sufferisland"
+    - "https://www.tiktok.com/@sufferisland"
 
 author:
   name: "Suffer Island"
@@ -50,9 +50,9 @@ author:
     - label: "YouTube"
       icon: "fab fa-fw fa-youtube"
       url: "https://www.youtube.com/@Suffer.Island"
-#    - label: "TikTok"
-#      icon: "fab fa-fw fa-tiktok"
-#      url: "https://www.tiktok.com/@sufferisland"
+    - label: "TikTok"
+      icon: "fab fa-fw fa-tiktok"
+      url: "https://www.tiktok.com/@sufferisland"
     - label: "Discord"
       icon: "fab fa-fw fa-discord"
       url: *discord

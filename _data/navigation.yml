@@ -3,8 +3,8 @@ main:
     url: /
   - title: "About"
     url: /about/
-#  - title: "News"
-#    url: /news/
+  - title: "News"
+    url: /news/
 #  - title: "Gallery"
 #    url: /gallery/
   - title: "Applications"
